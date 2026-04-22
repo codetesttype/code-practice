@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Local Code Typer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Local Code Typer</h1>
+        
+        <label for="code-source">1. Ovde nalepi kod koji vežbaš:</label>
+        <textarea id="code-source" placeholder="Unesi kod ovde..."></textarea>
+        
+        <label>2. Vežbaj:</label>
+        <div class="settings">
+            <span>Osvetljenost teksta:</span>
+            <button onclick="setBrightness('high')">High</button>
+            <button onclick="setBrightness('medium')">Medium</button>
+            <button onclick="setBrightness('hard')">Hard Mode</button>
+        </div>
+
+        <div id="typing-box" data-brightness="medium">
+            <div id="text-display"></div>
+            <textarea id="user-input" spellcheck="false" autocomplete="off" autofocus></textarea>
+        </div>
+
+        <p class="hint">Pritisni Tab za uvlačenje. Tekst postaje <span style="color: #f44747;">crven</span> na greškama.</p>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
