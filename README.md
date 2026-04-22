@@ -1,5 +1,7 @@
 # Local Code Typer
 
+https://codetesttype.github.io/code-practice/
+
 **Local Code Typer** je minimalistički alat dizajniran za programere koji žele da unaprede svoju preciznost i brzinu kucanja sintakse. Fokus aplikacije je na izgradnji *mišićne memorije* kroz ponavljanje korisnički definisanih fragmenata koda.
 
 ### Pregled Funkcionalnosti
